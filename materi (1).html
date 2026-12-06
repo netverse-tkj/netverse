@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Materi pembelajaran Teknik Komputer dan Jaringan di NETVERSE.">
+  <title>Materi TKJ - NETVERSE</title>
+  <style>
+    :root {
+      --navy: #07152f;
+      --blue: #1457d9;
+      --blue2: #2878f0;
+      --light: #eef5ff;
+      --text: #172033;
+      --muted: #5d6b82;
+      --white: #ffffff;
+      --line: #dce6f5;
+      --shadow: 0 12px 30px rgba(15, 48, 100, .09);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background: #f5f8fd;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    .navbar {
+      position: sticky; top: 0; z-index: 10;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 24px; padding: 15px max(5%, calc((100% - 1180px)/2));
+      background: var(--navy); color: white;
+      box-shadow: 0 4px 18px rgba(0,0,0,.15);
+    }
+    .brand { font-size: 23px; font-weight: 850; letter-spacing: .5px; line-height: 1.1; }
+    .brand span { color: #58a0ff; }
+    .brand small { display: block; color: #b9c9e6; font-size: 11px; font-weight: 500; letter-spacing: .2px; margin-top: 5px; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 22px; align-items: center; font-size: 14px; font-weight: 650; }
+    .nav-links a { color: #e4edff; transition: color .2s; }
+    .nav-links a:hover, .nav-links a.active { color: #66a7ff; }
+    .hero {
+      color: white; text-align: center; padding: 68px 20px 72px;
+      background: linear-gradient(125deg, #082b78, #1457d9 55%, #3989f4);
+    }
+    .eyebrow {
+      display: inline-block; border: 1px solid rgba(255,255,255,.45);
+      border-radius: 30px; padding: 5px 16px; font-size: 12px;
+      font-weight: 750; letter-spacing: 1.2px; margin-bottom: 14px;
+      background: rgba(255,255,255,.1);
+    }
+    .hero h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.2; margin-bottom: 12px; }
+    .hero p { max-width: 720px; margin: auto; color: #e5efff; font-size: 16px; }
+    .container { width: min(1100px, 90%); margin: 42px auto 70px; }
+    .intro { text-align: center; max-width: 760px; margin: 0 auto 30px; }
+    .intro h2 { color: #123f9b; font-size: 27px; margin-bottom: 8px; }
+    .intro p { color: var(--muted); }
+    .materi-card {
+      background: var(--white); border: 1px solid var(--line);
+      border-radius: 17px; padding: 27px 30px; margin: 20px 0;
+      box-shadow: var(--shadow);
+    }
+    .materi-heading { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+    .number {
+      flex: 0 0 46px; height: 46px; display: grid; place-items: center;
+      border-radius: 13px; color: white; font-weight: 800; font-size: 18px;
+      background: linear-gradient(135deg, var(--blue), #55a1ff);
+    }
+    h3 { color: #123f9b; font-size: 21px; line-height: 1.3; }
+    h4 { color: #183d79; font-size: 16px; margin: 17px 0 6px; }
+    .materi-card p { color: #43516a; margin: 7px 0; }
+    .materi-card ul, .materi-card ol { color: #43516a; padding-left: 23px; margin: 7px 0; }
+    .materi-card li { padding: 2px 0; }
+    .note {
+      margin-top: 14px; padding: 12px 15px; border-left: 4px solid #3989f4;
+      border-radius: 8px; background: var(--light); color: #244477;
+    }
+    .footer { background: var(--navy); color: #c8d6ee; text-align: center; padding: 25px 15px; font-size: 13px; }
+    .footer strong { color: white; }
+    @media (max-width: 760px) {
+      .navbar { align-items: flex-start; flex-direction: column; gap: 13px; padding: 14px 5%; }
+      .nav-links { gap: 10px 17px; font-size: 13px; }
+      .hero { padding: 52px 18px; }
+      .container { width: 92%; margin-top: 30px; }
+      .materi-card { padding: 21px 19px; }
+      h3 { font-size: 19px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="index.html">NET<span>VERSE</span><small>Pojok Digital TKJ</small></a>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="index.html">Home</a>
+      <a class="active" href="materi.html">Materi TKJ</a>
+      <a href="tutorial.html">Tutorial</a>
+      <a href="perangkat.html">Perangkat</a>
+      <a href="karya-siswa.html">Karya Siswa</a>
+      <a href="galeri.html">Galeri</a>
+      <a href="tips-trik.html">Tips &amp; Tricks</a>
+      <a href="tentang.html">Tentang</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <span class="eyebrow">PUSAT PEMBELAJARAN TKJ</span>
+    <h1>Materi Teknik Komputer dan Jaringan</h1>
+    <p>Pelajari dasar jaringan komputer, model OSI, IP Address, MikroTik, web design, dan perangkat keras komputer melalui materi yang disusun secara bertahap.</p>
+  </section>
+
+  <main class="container">
+    <div class="intro">
+      <h2>Daftar Materi Pembelajaran</h2>
+      <p>Berikut enam materi dasar yang dapat digunakan sebagai bahan belajar siswa Teknik Komputer dan Jaringan (TKJ). Semua materi ditampilkan langsung pada halaman ini.</p>
+    </div>
+
+    <article class="materi-card" id="jaringan">
+      <div class="materi-heading"><span class="number">01</span><h3>Dasar-Dasar Jaringan Komputer</h3></div>
+      <p><strong>Jaringan komputer</strong> adalah hubungan antara dua atau lebih perangkat komputer yang saling terhubung agar dapat bertukar data dan berbagi sumber daya, seperti file, printer, atau koneksi internet.</p>
+      <h4>Jenis jaringan berdasarkan jangkauan</h4>
+      <ul>
+        <li><strong>PAN (Personal Area Network):</strong> jaringan pribadi dengan jangkauan sangat dekat, misalnya koneksi ponsel dengan laptop melalui Bluetooth.</li>
+        <li><strong>LAN (Local Area Network):</strong> jaringan dalam area terbatas, seperti rumah, laboratorium, atau gedung sekolah.</li>
+        <li><strong>MAN (Metropolitan Area Network):</strong> jaringan yang menghubungkan beberapa lokasi dalam wilayah kota.</li>
+        <li><strong>WAN (Wide Area Network):</strong> jaringan dengan cakupan wilayah sangat luas, misalnya menghubungkan jaringan antarkota atau antarnegara.</li>
+      </ul>
+      <h4>Perangkat jaringan yang umum digunakan</h4>
+      <ul>
+        <li><strong>Router:</strong> menghubungkan jaringan yang berbeda dan meneruskan paket data.</li>
+        <li><strong>Switch:</strong> menghubungkan beberapa perangkat dalam satu jaringan lokal.</li>
+        <li><strong>Access Point:</strong> menyediakan akses jaringan nirkabel (Wi-Fi).</li>
+        <li><strong> kabel UTP:</strong> media penghantar data pada jaringan kabel Ethernet.</li>
+      </ul>
+      <div class="note"><strong>Kesimpulan:</strong> Jaringan komputer memudahkan komunikasi, pertukaran data, dan penggunaan sumber daya secara bersama-sama.</div>
+    </article>
+
+    <article class="materi-card" id="osi">
+      <div class="materi-heading"><span class="number">02</span><h3>Model OSI dan TCP/IP</h3></div>
+      <p><strong>Model OSI (Open Systems Interconnection)</strong> adalah model referensi yang membagi proses komunikasi jaringan menjadi tujuh lapisan. Model ini membantu kita memahami bagaimana data dikirim dari satu perangkat ke perangkat lain.</p>
+      <h4>Tujuh lapisan OSI</h4>
+      <ol>
+        <li><strong>Physical:</strong> mengirimkan bit melalui media fisik, seperti kabel dan gelombang radio.</li>
+        <li><strong>Data Link:</strong> mengatur pengiriman data antarperangkat yang terhubung langsung dan menggunakan alamat MAC.</li>
+        <li><strong>Network:</strong> menangani pengalamatan logis dan pemilihan rute, contohnya menggunakan IP.</li>
+        <li><strong>Transport:</strong> mengatur komunikasi dari ujung ke ujung; contoh protokolnya TCP dan UDP.</li>
+        <li><strong>Session:</strong> membangun, mengelola, dan mengakhiri sesi komunikasi.</li>
+        <li><strong>Presentation:</strong> menangani format data, penerjemahan, kompresi, dan enkripsi.</li>
+        <li><strong>Application:</strong> menyediakan layanan jaringan yang digunakan aplikasi, contohnya HTTP, FTP, dan DNS.</li>
+      </ol>
+      <h4>Model TCP/IP</h4>
+      <p>Model TCP/IP adalah model komunikasi yang digunakan dalam jaringan internet. Secara umum, model ini terdiri dari empat lapisan:</p>
+      <ol>
+        <li><strong>Network Access:</strong> komunikasi melalui media jaringan.</li>
+        <li><strong>Internet:</strong> pengalamatan dan pengiriman paket antarjaringan, terutama menggunakan IP.</li>
+        <li><strong>Transport:</strong> komunikasi antaraplikasi menggunakan TCP atau UDP.</li>
+        <li><strong>Application:</strong> protokol yang digunakan aplikasi, seperti HTTP, DNS, dan SMTP.</li>
+      </ol>
+      <div class="note"><strong>Kesimpulan:</strong> OSI membantu menjelaskan fungsi jaringan melalui tujuh lapisan, sedangkan TCP/IP menggambarkan kumpulan protokol yang digunakan dalam komunikasi internet.</div>
+    </article>
+
+    <article class="materi-card" id="ip-address">
+      <div class="materi-heading"><span class="number">03</span><h3>IP Address dan Subnetting</h3></div>
+      <p><strong>IP Address</strong> adalah alamat logis yang digunakan untuk mengenali perangkat dalam jaringan IP. Setiap perangkat membutuhkan konfigurasi alamat yang sesuai agar dapat berkomunikasi di jaringan.</p>
+      <h4>Mengenal IPv4</h4>
+      <p>IPv4 memiliki panjang 32 bit dan biasanya ditulis dalam empat kelompok angka desimal yang dipisahkan tanda titik. Contoh: <strong>192.168.1.10</strong>.</p>
+      <h4>Bagian penting konfigurasi jaringan</h4>
+      <ul>
+        <li><strong>IP Address:</strong> alamat perangkat pada jaringan.</li>
+        <li><strong>Subnet Mask:</strong> menentukan bagian alamat yang menunjukkan jaringan dan bagian yang menunjukkan host.</li>
+        <li><strong>Default Gateway:</strong> alamat perangkat, biasanya router, yang menjadi jalur menuju jaringan lain.</li>
+        <li><strong>DNS (Domain Name System):</strong> layanan yang membantu menerjemahkan nama domain menjadi alamat IP.</li>
+      </ul>
+      <h4>Apa itu subnetting?</h4>
+      <p>Subnetting adalah proses membagi satu jaringan IP menjadi beberapa jaringan yang lebih kecil. Tujuannya antara lain mengatur penggunaan alamat IP, memisahkan kelompok perangkat, dan membantu pengelolaan jaringan.</p>
+      <p>Contoh penulisan prefix adalah <strong>/24</strong>, yang berarti 24 bit pertama digunakan sebagai bagian jaringan. Pada IPv4, prefix /24 setara dengan subnet mask 255.255.255.0.</p>
+      <div class="note"><strong>Kesimpulan:</strong> IP Address berfungsi sebagai alamat perangkat, sedangkan subnetting membantu membagi dan mengelola jaringan menjadi beberapa bagian.</div>
+    </article>
+
+    <article class="materi-card" id="mikrotik">
+      <div class="materi-heading"><span class="number">04</span><h3>Konfigurasi Dasar MikroTik</h3></div>
+      <p><strong>MikroTik</strong> adalah perangkat dan sistem operasi jaringan yang dapat digunakan untuk mengelola lalu lintas jaringan. RouterOS menyediakan berbagai fitur, seperti routing, firewall, DHCP, dan NAT.</p>
+      <h4>Aplikasi untuk mengelola MikroTik</h4>
+      <p><strong>Winbox</strong> merupakan aplikasi yang umum digunakan untuk mengakses dan mengatur perangkat MikroTik melalui antarmuka grafis.</p>
+      <h4>Istilah konfigurasi dasar</h4>
+      <ul>
+        <li><strong>IP Address:</strong> memberikan alamat IP pada interface router.</li>
+        <li><strong>DHCP Server:</strong> membagikan konfigurasi IP secara otomatis kepada perangkat klien.</li>
+        <li><strong>DNS:</strong> membantu perangkat menerjemahkan nama domain menjadi alamat IP.</li>
+        <li><strong>NAT:</strong> menerjemahkan alamat jaringan, salah satunya agar beberapa perangkat jaringan lokal dapat menggunakan satu alamat IP publik.</li>
+        <li><strong>Firewall:</strong> mengatur lalu lintas jaringan berdasarkan aturan keamanan.</li>
+      </ul>
+      <h4>Urutan umum saat belajar konfigurasi</h4>
+      <ol>
+        <li>Kenali port dan interface pada router.</li>
+        <li>Pelajari alamat IP dan fungsi setiap interface.</li>
+        <li>Pahami pengaturan DHCP dan DNS.</li>
+        <li>Pelajari routing dan NAT menggunakan topologi latihan.</li>
+        <li>Uji koneksi dan periksa konfigurasi bersama guru atau pendamping.</li>
+      </ol>
+      <div class="note"><strong>Catatan:</strong> Lakukan praktik konfigurasi pada perangkat atau simulasi latihan yang diizinkan. Pahami fungsi setiap pengaturan sebelum menerapkannya pada jaringan yang sedang digunakan.</div>
+    </article>
+
+    <article class="materi-card" id="web-design">
+      <div class="materi-heading"><span class="number">05</span><h3>Dasar-Dasar Web Design</h3></div>
+      <p><strong>Web design</strong> adalah proses merancang tampilan dan pengalaman pengguna pada sebuah website. Website yang baik memiliki susunan informasi yang jelas, mudah dibaca, dan dapat digunakan melalui berbagai ukuran layar.</p>
+      <h4>Teknologi dasar pembuatan website</h4>
+      <ul>
+        <li><strong>HTML:</strong> menyusun struktur dan isi halaman, seperti judul, paragraf, gambar, tautan, dan tabel.</li>
+        <li><strong>CSS:</strong> mengatur tampilan halaman, seperti warna, ukuran teks, jarak, tata letak, dan responsivitas.</li>
+        <li><strong>JavaScript:</strong> menambahkan interaksi, seperti tombol, menu, validasi formulir, dan perubahan konten.</li>
+      </ul>
+      <h4>Struktur dasar HTML</h4>
+      <p>Dokumen HTML umumnya memiliki elemen <strong>html</strong>, <strong>head</strong>, dan <strong>body</strong>. Bagian head berisi informasi halaman, sedangkan body berisi konten yang ditampilkan kepada pengunjung.</p>
+      <h4>Langkah membuat website sederhana</h4>
+      <ol>
+        <li>Tentukan tujuan dan isi website.</li>
+        <li>Buat file <strong>index.html</strong> sebagai halaman utama.</li>
+        <li>Susun konten menggunakan HTML.</li>
+        <li>Atur desain menggunakan CSS.</li>
+        <li>Tambahkan interaksi dengan JavaScript jika diperlukan.</li>
+        <li>Uji website pada komputer dan ponsel.</li>
+      </ol>
+      <div class="note"><strong>Kesimpulan:</strong> HTML membentuk struktur, CSS mengatur tampilan, dan JavaScript menambahkan interaksi pada website.</div>
+    </article>
+
+    <article class="materi-card" id="hardware">
+      <div class="materi-heading"><span class="number">06</span><h3>Perangkat Keras Komputer</h3></div>
+      <p><strong>Perangkat keras (hardware)</strong> adalah seluruh komponen fisik komputer yang dapat dilihat dan disentuh. Setiap komponen memiliki fungsi yang berbeda dan bekerja sama agar komputer dapat digunakan.</p>
+      <h4>Komponen utama komputer</h4>
+      <ul>
+        <li><strong>Motherboard:</strong> papan utama tempat berbagai komponen komputer terpasang dan saling terhubung.</li>
+        <li><strong>Processor (CPU):</strong> menjalankan instruksi dan memproses data.</li>
+        <li><strong>RAM:</strong> menyimpan data sementara yang sedang digunakan komputer.</li>
+        <li><strong>HDD/SSD:</strong> menyimpan sistem operasi, aplikasi, dan file secara permanen.</li>
+        <li><strong>Power Supply:</strong> menyediakan daya listrik untuk komponen komputer.</li>
+        <li><strong>VGA/GPU:</strong> mengolah dan menghasilkan tampilan grafis.</li>
+        <li><strong>Monitor:</strong> menampilkan informasi visual dari komputer.</li>
+        <li><strong>Keyboard dan mouse:</strong> perangkat input untuk memasukkan perintah.</li>
+      </ul>
+      <h4>Perangkat jaringan</h4>
+      <p>Dalam bidang TKJ, perangkat jaringan yang sering dijumpai antara lain router, switch, access point, modem, kartu jaringan (NIC), serta media transmisi seperti kabel UTP dan fiber optik.</p>
+      <div class="note"><strong>Kesimpulan:</strong> Memahami fungsi hardware membantu siswa mengenali komponen komputer, melakukan perawatan dasar, dan memahami perangkat yang digunakan dalam jaringan.</div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <strong>NETVERSE – Pojok Digital TKJ</strong><br>
+    Explore Technology, Connect the Future.<br>
+    <span>&copy; <span id="year"></span> NETVERSE. Media pembelajaran Teknik Komputer dan Jaringan.</span>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
