@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karya Siswa | NETVERSE</title>
+  <style>
+    :root {
+      --navy: #102b55;
+      --blue: #183b70;
+      --light: #f4f7fc;
+      --text: #172554;
+      --muted: #64748b;
+      --border: #dbe3ef;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--light);
+      color: var(--text);
+    }
+    header {
+      padding: 28px 18px;
+      text-align: center;
+      color: white;
+      background: var(--navy);
+    }
+    header h1 { margin: 0 0 8px; letter-spacing: 2px; }
+    header p { margin: 0; }
+    nav {
+      padding: 14px;
+      text-align: center;
+      background: var(--blue);
+    }
+    nav a {
+      display: inline-block;
+      margin: 4px 10px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+    main {
+      width: min(920px, calc(100% - 32px));
+      margin: 30px auto;
+    }
+    .card {
+      padding: 22px;
+      margin-bottom: 22px;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 0 4px 14px #102b5510;
+    }
+    h2 { margin-top: 0; }
+    label {
+      display: block;
+      margin: 14px 0 7px;
+      font-weight: bold;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font: inherit;
+      background: white;
+    }
+    textarea { resize: vertical; }
+    button {
+      margin-top: 16px;
+      padding: 12px 20px;
+      border: 0;
+      border-radius: 8px;
+      color: white;
+      background: var(--blue);
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover { background: var(--navy); }
+    .hint { color: var(--muted); font-size: 14px; line-height: 1.5; }
+    .karya img {
+      display: block;
+      width: 100%;
+      max-height: 420px;
+      margin-top: 14px;
+      object-fit: contain;
+      border-radius: 9px;
+      background: #eef2f7;
+    }
+    .empty { color: var(--muted); }
+    footer {
+      padding: 20px;
+      text-align: center;
+      color: white;
+      background: var(--navy);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>NETVERSE</h1>
+    <p>Tempat Berbagi Kreativitas dan Karya Siswa</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="karya-siswa.html">Karya Siswa</a>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h2>Karya Siswa</h2>
+      <p>Bagikan hasil kreativitas dan karya terbaikmu di sini.</p>
+
+      <form id="formKarya">
+        <label for="nama">Nama Siswa</label>
+        <input id="nama" type="text" maxlength="80" required>
+
+        <label for="kelas">Kelas</label>
+        <input id="kelas" type="text" maxlength="40" required>
+
+        <label for="judul">Judul Karya</label>
+        <input id="judul" type="text" maxlength="100" required>
+
+        <label for="deskripsi">Deskripsi Karya</label>
+        <textarea id="deskripsi" rows="4" maxlength="1000" required></textarea>
+
+        <label for="gambar">Upload Gambar Karya</label>
+        <input id="gambar" type="file" accept="image/*" required>
+        <p class="hint">Pilih gambar berformat JPG, PNG, atau format gambar lain yang didukung browser.</p>
+
+        <button type="submit">Kirim Karya</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Daftar Karya Siswa</h2>
+      <div id="daftarKarya">
+        <p class="empty">Belum ada karya yang ditampilkan.</p>
+      </div>
+      <p class="hint">Catatan: versi ini menampilkan karya selama halaman masih terbuka. Data belum tersimpan ke server atau database dan belum otomatis dibagikan ke pengunjung lain.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 NETVERSE | Teknologi dan Kreativitas</footer>
+
+  <script>
+    const form = document.getElementById("formKarya");
+    const daftar = document.getElementById("daftarKarya");
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const file = document.getElementById("gambar").files[0];
+      if (!file || !file.type.startsWith("image/")) {
+        alert("Silakan pilih file gambar yang valid.");
+        return;
+      }
+
+      const reader = new FileReader();
+      reader.onload = function () {
+        const card = document.createElement("article");
+        card.className = "card karya";
+
+        const judul = document.createElement("h3");
+        judul.textContent = document.getElementById("judul").value.trim();
+
+        const identitas = document.createElement("p");
+        identitas.textContent =
+          document.getElementById("nama").value.trim() + " — " +
+          document.getElementById("kelas").value.trim();
+
+        const deskripsi = document.createElement("p");
+        deskripsi.textContent = document.getElementById("deskripsi").value.trim();
+
+        const gambar = document.createElement("img");
+        gambar.src = reader.result;
+        gambar.alt = "Gambar karya " + judul.textContent;
+
+        card.append(judul, identitas, deskripsi, gambar);
+        const pesanKosong = daftar.querySelector(".empty");
+        if (pesanKosong) pesanKosong.remove();
+        daftar.prepend(card);
+        form.reset();
+      };
+
+      reader.onerror = function () {
+        alert("Gambar tidak dapat dibaca. Silakan coba file lain.");
+      };
+
+      reader.readAsDataURL(file);
+    });
+  </script>
+</body>
+</html>
