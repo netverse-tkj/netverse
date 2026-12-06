@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tutorial praktik Teknik Komputer dan Jaringan dari NETVERSE.">
+<title>Tutorial - NETVERSE</title>
+<style>
+:root{--navy:#07152f;--blue:#1457d9;--blue2:#2878f0;--pale:#eef5ff;--text:#172033;--muted:#5d6b82;--line:#dce6f5;--shadow:0 12px 30px rgba(15,48,100,.09)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--text);background:#f5f8fd;line-height:1.7}
+a{color:inherit;text-decoration:none}
+.navbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:15px max(5%,calc((100% - 1180px)/2));background:var(--navy);color:white;box-shadow:0 4px 18px rgba(0,0,0,.15)}
+.brand{font-size:23px;font-weight:850;letter-spacing:.5px;line-height:1.1}.brand span{color:#58a0ff}.brand small{display:block;color:#b9c9e6;font-size:11px;font-weight:500;margin-top:5px}
+.nav-links{display:flex;flex-wrap:wrap;gap:22px;align-items:center;font-size:14px;font-weight:650}.nav-links a{color:#e4edff}.nav-links a:hover,.nav-links a.active{color:#66a7ff}
+.hero{color:white;text-align:center;padding:65px 20px 70px;background:linear-gradient(125deg,#082b78,#1457d9 55%,#3989f4)}
+.eyebrow{display:inline-block;border:1px solid rgba(255,255,255,.45);border-radius:30px;padding:5px 16px;font-size:12px;font-weight:750;letter-spacing:1.2px;margin-bottom:14px;background:rgba(255,255,255,.1)}
+.hero h1{font-size:clamp(32px,5vw,47px);line-height:1.2;margin-bottom:12px}.hero p{max-width:740px;margin:auto;color:#e5efff}
+.container{width:min(1100px,90%);margin:42px auto 70px}.intro{text-align:center;max-width:760px;margin:0 auto 28px}.intro h2,.section-title{color:#123f9b;font-size:27px;margin-bottom:8px}.intro p,.section-lead{color:var(--muted)}
+.tutorial-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.tutorial-card,.form-card{background:white;border:1px solid var(--line);border-radius:17px;padding:24px;box-shadow:var(--shadow)}
+.tag{display:inline-block;border-radius:30px;background:#e8f1ff;color:#1451b8;padding:4px 11px;font-size:12px;font-weight:750;margin-bottom:10px}
+.tutorial-card h3{color:#123f9b;font-size:20px;line-height:1.35;margin-bottom:8px}.tutorial-card p{color:#526078;margin:7px 0}.tutorial-card ol{padding-left:21px;color:#43516a;margin:10px 0}.tutorial-card li{padding:2px 0}
+.note{margin-top:12px;padding:11px 14px;border-left:4px solid #3989f4;border-radius:8px;background:var(--pale);color:#244477;font-size:14px}
+.submit-section{margin-top:55px;scroll-margin-top:100px}.section-lead{margin-bottom:22px}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}
+label{font-weight:700;color:#263b61;font-size:14px}
+input,select,textarea{width:100%;font:inherit;color:var(--text);border:1px solid #cbd8eb;border-radius:10px;padding:11px 12px;background:#fff;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#3989f4;box-shadow:0 0 0 3px rgba(57,137,244,.13)}textarea{min-height:125px;resize:vertical}input[type=file]{padding:9px;background:#f8fbff}
+.help{font-size:12px;color:var(--muted)}.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:10px;padding:12px 20px;background:linear-gradient(110deg,var(--blue),var(--blue2));color:white;font-weight:750;font-size:15px;cursor:pointer;margin-top:18px}
+.privacy{margin-top:15px;padding:12px 14px;border-radius:10px;background:#fff8e8;color:#72521a;font-size:13px}
+.footer{background:var(--navy);color:#c8d6ee;text-align:center;padding:25px 15px;font-size:13px}.footer strong{color:white}
+@media(max-width:760px){.navbar{align-items:flex-start;flex-direction:column;gap:13px;padding:14px 5%}.nav-links{gap:10px 17px;font-size:13px}.hero{padding:50px 18px}.container{width:92%;margin-top:30px}.tutorial-grid,.form-grid{grid-template-columns:1fr}.form-card{padding:20px}.field.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<header class="navbar">
+<a class="brand" href="index.html">NET<span>VERSE</span><small>Pojok Digital TKJ</small></a>
+<nav class="nav-links" aria-label="Navigasi utama">
+<a href="index.html">Home</a><a href="materi.html">Materi TKJ</a><a class="active" href="tutorial.html">Tutorial</a><a href="perangkat.html">Perangkat</a><a href="karya-siswa.html">Karya Siswa</a><a href="galeri.html">Galeri</a><a href="tips-trik.html">Tips &amp; Tricks</a><a href="tentang.html">Tentang</a>
+</nav>
+</header>
+
+<section class="hero">
+<span class="eyebrow">PANDUAN PRAKTIK TKJ</span>
+<h1>Tutorial NETVERSE</h1>
+<p>Temukan panduan langkah demi langkah untuk mengenal jaringan komputer, perangkat, dan pembuatan website. Pengunjung juga dapat mengirimkan tutorial untuk ditinjau pengelola.</p>
+</section>
+
+<main class="container">
+<section aria-labelledby="daftar-tutorial">
+<div class="intro"><h2 id="daftar-tutorial">Tutorial Pilihan</h2><p>Mulai dari dasar dan lakukan praktik dengan perangkat atau simulasi yang diizinkan oleh guru atau pengelola laboratorium.</p></div>
+<div class="tutorial-grid">
+<article class="tutorial-card"><span class="tag">Jaringan Komputer</span><h3>1. Mengenal Topologi Jaringan</h3><p>Topologi jaringan adalah bentuk atau pola hubungan antarperangkat dalam jaringan komputer.</p><ol><li>Kenali perangkat yang akan dihubungkan, seperti komputer dan switch.</li><li>Pelajari bentuk topologi star, bus, ring, dan mesh.</li><li>Gambarkan hubungan perangkat sesuai topologi yang dipilih.</li><li>Diskusikan kelebihan dan kekurangan setiap topologi.</li></ol><div class="note"><strong>Catatan:</strong> Topologi star banyak digunakan pada LAN karena setiap perangkat terhubung ke perangkat pusat, biasanya switch.</div></article>
+<article class="tutorial-card"><span class="tag">Pengalamatan IP</span><h3>2. Memahami IP Address pada Komputer</h3><p>IP Address merupakan alamat logis yang membantu perangkat dikenali dan berkomunikasi dalam jaringan.</p><ol><li>Buka pengaturan jaringan pada komputer latihan.</li><li>Amati informasi IPv4, subnet mask, dan default gateway.</li><li>Catat hasil pengamatan untuk bahan belajar.</li><li>Bandingkan konfigurasi perangkat dalam satu jaringan.</li></ol><div class="note"><strong>Catatan:</strong> Jangan mengubah pengaturan jaringan sekolah tanpa izin guru atau administrator.</div></article>
+<article class="tutorial-card"><span class="tag">Perangkat Jaringan</span><h3>3. Mengenal Fungsi Router dan Switch</h3><p>Router menghubungkan jaringan yang berbeda, sedangkan switch menghubungkan perangkat dalam jaringan lokal.</p><ol><li>Amati bentuk dan port pada router serta switch.</li><li>Identifikasi kabel yang digunakan untuk menghubungkan perangkat.</li><li>Pelajari perbedaan fungsi router dan switch.</li><li>Buat diagram sederhana hubungan perangkat.</li></ol><div class="note"><strong>Catatan:</strong> Gunakan perangkat praktik yang disediakan dan ikuti arahan pendamping.</div></article>
+<article class="tutorial-card"><span class="tag">Web Design</span><h3>4. Membuat Halaman Web Sederhana</h3><p>HTML digunakan untuk menyusun struktur halaman web. CSS mengatur tampilannya, sedangkan JavaScript dapat menambahkan interaksi.</p><ol><li>Buat folder proyek untuk menyimpan file website.</li><li>Buat file bernama <strong>index.html</strong>.</li><li>Susun judul dan paragraf menggunakan HTML.</li><li>Tambahkan CSS agar halaman lebih menarik.</li><li>Buka file melalui browser untuk melihat hasilnya.</li></ol><div class="note"><strong>Catatan:</strong> Simpan file dengan ekstensi yang benar, misalnya .html untuk halaman HTML.</div></article>
+<article class="tutorial-card"><span class="tag">Perawatan Komputer</span><h3>5. Perawatan Dasar Komputer</h3><p>Perawatan rutin membantu menjaga kebersihan dan kondisi perangkat komputer.</p><ol><li>Matikan komputer sesuai prosedur sebelum membersihkan bagian luar.</li><li>Jaga ventilasi komputer agar tidak tertutup debu.</li><li>Rapikan kabel supaya area kerja aman dan tertata.</li><li>Gunakan perangkat lunak dari sumber tepercaya dan lakukan pembaruan sesuai arahan.</li></ol><div class="note"><strong>Catatan:</strong> Jangan membongkar komponen atau membersihkan bagian dalam perangkat tanpa pendamping yang kompeten.</div></article>
+<article class="tutorial-card"><span class="tag">Keamanan Digital</span><h3>6. Kebiasaan Aman Saat Menggunakan Internet</h3><p>Keamanan digital dimulai dari kebiasaan menggunakan akun dan layanan internet secara bijak.</p><ol><li>Gunakan kata sandi yang kuat dan berbeda untuk akun penting.</li><li>Aktifkan verifikasi dua langkah jika tersedia.</li><li>Periksa alamat situs sebelum memasukkan informasi.</li><li>Jangan membagikan kata sandi atau kode verifikasi kepada siapa pun.</li><li>Laporkan pesan atau tautan mencurigakan kepada orang tepercaya.</li></ol><div class="note"><strong>Catatan:</strong> Jangan mengirimkan kata sandi, kode OTP, atau data pribadi melalui formulir tutorial.</div></article>
+</div>
+</section>
+
+<section class="submit-section" id="kirim-tutorial" aria-labelledby="form-title">
+<h2 class="section-title" id="form-title">Kirim Tutorial dari Pengunjung</h2>
+<p class="section-lead">Punya panduan atau pengalaman praktik TKJ yang bermanfaat? Kirimkan usulan tutorial melalui formulir berikut. Pengelola akan meninjau isinya sebelum ditampilkan di NETVERSE.</p>
+<div class="form-card">
+<!-- GANTI EMAIL_PENGELOLA_KAMU dengan alamat email pengelola sebelum formulir digunakan. -->
+<form id="tutorialForm" action="https://formsubmit.co/EMAIL_PENGELOLA_KAMU" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="_subject" value="Usulan Tutorial Baru - NETVERSE">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="true">
+<div class="form-grid">
+<div class="field"><label for="nama">Nama pengirim *</label><input id="nama" name="Nama pengirim" type="text" maxlength="70" placeholder="Nama atau nama panggilan" required></div>
+<div class="field"><label for="email">Email pengirim *</label><input id="email" name="Email pengirim" type="email" maxlength="120" placeholder="nama@email.com" required></div>
+<div class="field"><label for="judul">Judul tutorial *</label><input id="judul" name="Judul tutorial" type="text" maxlength="120" placeholder="Contoh: Cara membuat kabel LAN" required></div>
+<div class="field"><label for="kategori">Kategori *</label><select id="kategori" name="Kategori" required><option value="">Pilih kategori</option><option>Jaringan Komputer</option><option>MikroTik</option><option>Perangkat Komputer</option><option>Web Design</option><option>Keamanan Digital</option><option>Lainnya</option></select></div>
+<div class="field full"><label for="isi">Isi atau langkah-langkah tutorial *</label><textarea id="isi" name="Isi tutorial" maxlength="6000" placeholder="Tuliskan tujuan, alat yang diperlukan, dan langkah-langkah tutorial secara jelas." required></textarea></div>
+<div class="field full"><label for="tautan">Link pendukung (opsional)</label><input id="tautan" name="Link pendukung" type="url" placeholder="https://..."><span class="help">Masukkan tautan video, dokumen, atau proyek yang boleh diakses publik.</span></div>
+<div class="field full"><label for="lampiran">Lampiran gambar atau PDF (opsional)</label><input id="lampiran" name="attachment" type="file" accept=".jpg,.jpeg,.png,.webp,.pdf"><span class="help">Pilih satu file yang relevan. Hindari dokumen yang berisi data pribadi.</span></div>
+</div>
+<button class="btn" type="submit">Kirim Usulan Tutorial</button>
+<p class="help" style="margin-top:10px">Materi yang dikirim akan ditinjau pengelola sebelum dipublikasikan.</p>
+<div class="privacy"><strong>Jaga privasi:</strong> Jangan cantumkan alamat rumah, nomor telepon pribadi, kata sandi, kode OTP, atau informasi rahasia. Jangan mengirim karya orang lain tanpa izin.</div>
+</form>
+</div>
+</section>
+</main>
+
+<footer class="footer"><strong>NETVERSE – Pojok Digital TKJ</strong><br>Explore Technology, Connect the Future.<br><span>&copy; <span id="year"></span> NETVERSE. Media pembelajaran Teknik Komputer dan Jaringan.</span></footer>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("tutorialForm").addEventListener("submit",function(event){
+ if(this.action.includes("EMAIL_PENGELOLA_KAMU")){
+  event.preventDefault();
+  alert("Formulir belum diaktifkan. Ganti EMAIL_PENGELOLA_KAMU pada atribut action dengan alamat email penerima terlebih dahulu.");
+ }
+});
+</script>
+</body>
+</html>
